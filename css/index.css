@@ -1,4 +1,10 @@
-body { margin: 0; overflow: hidden; background-color: #000; font-family: 'Arial', sans-serif; }
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: 'Arial', sans-serif;
+}
+
 #ui {
     position: absolute;
     top: 20px;
@@ -7,8 +13,21 @@ body { margin: 0; overflow: hidden; background-color: #000; font-family: 'Arial'
     pointer-events: none;
     z-index: 10;
 }
-h1 { margin: 0; font-size: 24px; letter-spacing: 2px; text-transform: uppercase; text-shadow: 0 0 10px rgba(220, 189, 133, 0.5); }
-p { margin: 5px 0 0 0; font-size: 14px; color: #aaa; }
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(220, 189, 133, 0.5);
+}
+
+p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
 #info-panel {
     position: absolute;
     bottom: 20px;
@@ -21,8 +40,19 @@ p { margin: 5px 0 0 0; font-size: 14px; color: #aaa; }
     max-width: 300px;
     pointer-events: none;
 }
-#info-title { margin: 0 0 5px 0; font-size: 18px; color: #dcbd85; }
-#info-desc { margin: 0; font-size: 13px; line-height: 1.4; color: #ddd; }
+
+#info-title {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #dcbd85;
+}
+
+#info-desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #ddd;
+}
 
 .loading {
     position: absolute;
